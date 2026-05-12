@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Package, MapPin, Clock, CheckCircle, AlertCircle, Loader, Truck, Plane, Anchor, Home, Globe } from 'lucide-react';
+import { Search, Package, MapPin, Clock, CheckCircle, AlertCircle, Loader, Truck, Plane, Home, Globe } from 'lucide-react';
 import { getTrackingData, validateTrackingNumber } from '../utils/helpers';
 import { TrackingData } from '../types';
 import useSEO from '../hooks/useSEO';
